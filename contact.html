@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Sweet Dreams Bakery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🧁 Sweet Dreams</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Cakes</a>
+                    <div class="dropdown-content">
+                        <a href="cakes.html">All Cakes</a>
+                        <a href="birthday-cakes.html">Birthday Cakes</a>
+                        <a href="wedding-cakes.html">Wedding Cakes</a>
+                        <a href="occasional-cakes.html">Occasional Cakes</a>
+                        <a href="designer-cakes.html">Designer Cakes</a>
+                        <a href="photo-cakes.html">Photo Cakes</a>
+                    </div>
+                </li>
+                <li><a href="snacks.html">Snacks</a></li>
+                <li><a href="desserts.html">Desserts</a></li>
+                <li><a href="ice-cream.html">Ice Cream</a></li>
+                <li><a href="juice.html">Juice</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" class="cart-icon" onclick="toggleCart()">🛒 <span id="cart-count">0</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <h1>Contact Us ❤️</h1>
+        <p>We'd love to hear from you! Get in touch with us for any inquiries or orders.</p>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-card">
+                    <h3>📍 Location</h3>
+                    <p>123 Sweet Street, Bakery Lane</p>
+                    <p>City, State 12345</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>📞 Phone</h3>
+                    <p>+1 (555) 123-4567</p>
+                    <p>+1 (555) 987-6543</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>📧 Email</h3>
+                    <p>info@sweetdreamsbakery.com</p>
+                    <p>orders@sweetdreamsbakery.com</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>⏰ Hours</h3>
+                    <p>Monday - Friday: 9 AM - 8 PM</p>
+                    <p>Saturday - Sunday: 10 AM - 9 PM</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>🌐 Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-btn">Facebook</a>
+                        <a href="#" class="social-btn">Instagram</a>
+                        <a href="#" class="social-btn">Twitter</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-container">
+                <h2>Send us a Message</h2>
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Your Name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="Your Email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Your Phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Order Inquiry / Customization">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Tell us about your event or inquiry..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <h2>Find Us</h2>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.9537353!3d-37.8162!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0xf5844382533e8b0!2s123%20Sweet%20Street!5e0!3m2!1sen!2saq!4v" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2>🛒 Your Cart</h2>
+            <span class="close-btn" onclick="toggleCart()">&times;</span>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: $<span id="cart-total">0</span></strong>
+            </div>
+            <button class="btn-checkout">Proceed to Checkout</button>
+            <button class="btn-clear" onclick="clearCart()">Clear Cart</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Sweet Dreams Bakery. All rights reserved. Made with 💜 for you!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

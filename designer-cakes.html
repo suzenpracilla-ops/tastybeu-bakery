@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designer Cakes - Sweet Dreams Bakery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🧁 Sweet Dreams</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Cakes</a>
+                    <div class="dropdown-content">
+                        <a href="cakes.html">All Cakes</a>
+                        <a href="birthday-cakes.html">Birthday Cakes</a>
+                        <a href="wedding-cakes.html">Wedding Cakes</a>
+                        <a href="occasional-cakes.html">Occasional Cakes</a>
+                        <a href="designer-cakes.html">Designer Cakes</a>
+                        <a href="photo-cakes.html">Photo Cakes</a>
+                    </div>
+                </li>
+                <li><a href="snacks.html">Snacks</a></li>
+                <li><a href="desserts.html">Desserts</a></li>
+                <li><a href="ice-cream.html">Ice Cream</a></li>
+                <li><a href="juice.html">Juice</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" class="cart-icon" onclick="toggleCart()">🛒 <span id="cart-count">0</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>✨ Designer Cakes</h1>
+        <p>Artistic masterpieces for the most discerning tastes</p>
+    </section>
+
+    <!-- Products -->
+    <section class="products-section">
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="mm.html" alt="Marble Art Cake">
+                <h3>Marble Masterpiece</h3>
+                <p class="description">Hand-painted marble design cake</p>
+                <p class="price">4000</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Marble Masterpiece', 4000, this)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="ww.html" alt="Watercolor Cake">
+                <h3>Watercolor Dream</h3>
+                <p class="description">Artistic watercolor painted cake</p>
+                <p class="price">4000</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Watercolor Dream', 4000, this)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="gg.html" alt="Gold Leaf Cake">
+                <h3>Gold Leaf Glamour</h3>
+                <p class="description">Luxurious 24k gold leaf design</p>
+                <p class="price">4000</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Gold Leaf Glamour', 4000, this)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="ii.html" alt="Metallic Cake">
+                <h3>Metallic Mirror Glaze</h3>
+                <p class="description">Shiny metallic mirror glaze cake</p>
+                <p class="price">4000</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Metallic Mirror Glaze', 4000, this)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="cc.html" alt="Geode Cake">
+                <h3>Crystal Geode</h3>
+                <p class="description">Rock candy geode inspired cake</p>
+                <p class="price">4000</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Crystal Geode', 4000, this)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="ss.html" alt="Sugar Art Cake">
+                <h3>Sugar Art Sculpture</h3>
+                <p class="description">Hand-crafted sugar art cake</p>
+                <p class="price">$68.99</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Sugar Art Sculpture', 4000, this)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2>🛒 Your Cart</h2>
+            <span class="close-btn" onclick="toggleCart()">&times;</span>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: $<span id="cart-total">0</span></strong>
+            </div>
+            <button class="btn-checkout">Proceed to Checkout</button>
+            <button class="btn-clear" onclick="clearCart()">Clear Cart</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Sweet Dreams Bakery. All rights reserved. Made with 💜 for you!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

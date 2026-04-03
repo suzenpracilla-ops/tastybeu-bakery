@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Sweet Dreams Bakery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🧁 Sweet Dreams</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Cakes</a>
+                    <div class="dropdown-content">
+                        <a href="cakes.html">All Cakes</a>
+                        <a href="birthday-cakes.html">Birthday Cakes</a>
+                        <a href="wedding-cakes.html">Wedding Cakes</a>
+                        <a href="occasional-cakes.html">Occasional Cakes</a>
+                        <a href="designer-cakes.html">Designer Cakes</a>
+                        <a href="photo-cakes.html">Photo Cakes</a>
+                    </div>
+                </li>
+                <li><a href="snacks.html">Snacks</a></li>
+                <li><a href="desserts.html">Desserts</a></li>
+                <li><a href="ice-cream.html">Ice Cream</a></li>
+                <li><a href="juice.html">Juice</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" class="cart-icon" onclick="toggleCart()">🛒 <span id="cart-count">0</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="about-container">
+            <h1>About Sweet Dreams Bakery ❤️</h1>
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Our Story</h2>
+                    <p>
+                        Welcome to Sweet Dreams Bakery, where passion meets perfection! Founded in 2015, our bakery has been serving the community with 
+                        handmade, delicious treats for over a decade.
+                    </p>
+                    <p>
+                        We believe that every celebration deserves a perfect cake, and every moment deserves a sweet memory. Our skilled bakers work 
+                        tirelessly to create cakes and pastries that are not just beautiful, but absolutely delicious.
+                    </p>
+                    <h2>Our Mission</h2>
+                    <p>
+                        To provide the highest quality baked goods made with premium ingredients, creative designs, and exceptional customer service. 
+                        We use only the freshest ingredients and traditional baking techniques to ensure every product meets our high standards.
+                    </p>
+                    <h2>Why Choose Us?</h2>
+                    <ul>
+                        <li>✨ Custom designs for every occasion</li>
+                        <li>🍰 Premium quality ingredients</li>
+                        <li>👨‍🍳 Experienced professional bakers</li>
+                        <li>💝 Made with love and care</li>
+                        <li>📦 Fresh delivery guaranteed</li>
+                        <li>🎨 Unlimited creativity and customization</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="e1.html" alt="Our Bakery">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <h2>Meet Our Team</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <img src="beulaha.html" alt="Chef">
+                <h3>Beulaha</h3>
+                <p>Head Chef & Founder</p>
+            </div>
+            <div class="team-member">
+                <img src="jessy.html" alt="Chef">
+                <h3>crazy jessy</h3>
+                <p>Pastry Chef</p>
+            </div>
+            <div class="team-member">
+                <img src="heidi.html" alt="Chef">
+                <h3>heidi</h3>
+                <p>Designer & Decorator</p>
+            </div>
+            <div class="team-member">
+                <img src="shinchan.html" alt="Manager">
+                <h3>shinchan</h3>
+                <p>Manager</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2>🛒 Your Cart</h2>
+            <span class="close-btn" onclick="toggleCart()">&times;</span>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: $<span id="cart-total">0</span></strong>
+            </div>
+            <button class="btn-checkout">Proceed to Checkout</button>
+            <button class="btn-clear" onclick="clearCart()">Clear Cart</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Sweet Dreams Bakery. All rights reserved. Made with 💜 for you!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

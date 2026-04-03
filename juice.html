@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juice - Sweet Dreams Bakery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🧁 Sweet Dreams</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Cakes</a>
+                    <div class="dropdown-content">
+                        <a href="cakes.html">All Cakes</a>
+                        <a href="birthday-cakes.html">Birthday Cakes</a>
+                        <a href="wedding-cakes.html">Wedding Cakes</a>
+                        <a href="occasional-cakes.html">Occasional Cakes</a>
+                        <a href="designer-cakes.html">Designer Cakes</a>
+                        <a href="photo-cakes.html">Photo Cakes</a>
+                    </div>
+                </li>
+                <li><a href="snacks.html">Snacks</a></li>
+                <li><a href="desserts.html">Desserts</a></li>
+                <li><a href="ice-cream.html">Ice Cream</a></li>
+                <li><a href="juice.html">Juice</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" class="cart-icon" onclick="toggleCart()">🛒 <span id="cart-count">0</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>🥤 Juice</h1>
+        <p>Fresh and delicious freshly squeezed juices</p>
+    </section>
+
+    <!-- Products -->
+    <section class="products-section">
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="d1.html" alt="Orange Juice">
+                <h3>Fresh Orange</h3>
+                <p class="description">100% fresh orange juice (500ml)</p>
+                <p class="price">150</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Fresh Orange Juice', 150, this)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="d2.html" alt="Apple Juice">
+                <h3>Crisp Apple</h3>
+                <p class="description">Fresh pressed apple juice (500ml)</p>
+                <p class="price">50</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Crisp Apple Juice', 50, this)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="d3.html" alt="Mango Lassi">
+                <h3>Mango Lassi</h3>
+                <p class="description">Creamy mango yogurt drink (500ml)</p>
+                <p class="price">200</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Mango Lassi', 200, this)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="d4.html" alt="Carrot Juice">
+                <h3>Fresh Carrot</h3>
+                <p class="description">Nutritious carrot juice (500ml)</p>
+                <p class="price">200</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Fresh Carrot Juice', 200, this)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="d5.html" alt="Pomegranate Juice">
+                <h3>Pomegranate Power</h3>
+                <p class="description">Antioxidant pomegranate juice (500ml)</p>
+                <p class="price">200</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Pomegranate Power Juice', 200, this)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="d6.html" alt="Watermelon Juice">
+                <h3>Watermelon Refresh</h3>
+                <p class="description">Cool watermelon juice (500ml)</p>
+                <p class="price">75</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Watermelon Refresh Juice', 75, this)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2>🛒 Your Cart</h2>
+            <span class="close-btn" onclick="toggleCart()">&times;</span>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: $<span id="cart-total">0</span></strong>
+            </div>
+            <button class="btn-checkout">Proceed to Checkout</button>
+            <button class="btn-clear" onclick="clearCart()">Clear Cart</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Sweet Dreams Bakery. All rights reserved. Made with 💜 for you!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

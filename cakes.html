@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Cakes - Sweet Dreams Bakery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🧁 Sweet Dreams</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Cakes</a>
+                    <div class="dropdown-content">
+                        <a href="cakes.html">All Cakes</a>
+                        <a href="birthday-cakes.html">Birthday Cakes</a>
+                        <a href="wedding-cakes.html">Wedding Cakes</a>
+                        <a href="occasional-cakes.html">Occasional Cakes</a>
+                        <a href="designer-cakes.html">Designer Cakes</a>
+                        <a href="photo-cakes.html">Photo Cakes</a>
+                    </div>
+                </li>
+                <li><a href="snacks.html">Snacks</a></li>
+                <li><a href="desserts.html">Desserts</a></li>
+                <li><a href="ice-cream.html">Ice Cream</a></li>
+                <li><a href="juice.html">Juice</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" class="cart-icon" onclick="toggleCart()">🛒 <span id="cart-count">0</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>🎂 All Cakes</h1>
+        <p>Choose from our delicious cake collection</p>
+    </section>
+
+    <!-- Products -->
+    <section class="products-section">
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="ab.html" alt="Chocolate Cake">
+                <h3>Chocolate cake</h3>
+                <p class="description">Rich and moist chocolate cake</p>
+                <p class="price">500</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Chocolate cake', 50, this)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="bc.html" alt="Vanilla Cake">
+                <h3>Classic Vanilla</h3>
+                <p class="description">Smooth and creamy vanilla cake</p>
+                <p class="price">300</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Vanilla cake', 300, this)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="cd.html" alt="Strawberry Cake">
+                <h3>Strawberry Dream</h3>
+                <p class="description">Fresh strawberry layered cake</p>
+                <p class="price">650</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Strawberry Dream', 650, this)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="re.html" alt="Red Velvet">
+                <h3>Red Velvet</h3>
+                <p class="description">Elegant red velvet with cream cheese frosting</p>
+                <p class="price">650</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Red Velvet', 650, this)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="ef.html" alt="Carrot Cake">
+                <h3>Carrot Cake</h3>
+                <p class="description">Moist carrot cake with walnuts</p>
+                <p class="price">500</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('Carrot Cake', 500, this)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="fg.html" alt="Cheesecake">
+                <h3>New York Cheesecake</h3>
+                <p class="description">Creamy and rich cheesecake</p>
+                <p class="price">400</p>
+                <div class="product-actions">
+                    <input type="number" min="1" max="10" value="1" class="quantity">
+                    <button class="btn-add-cart" onclick="addToCart('New York Cheesecake', 400, this)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2>🛒 Your Cart</h2>
+            <span class="close-btn" onclick="toggleCart()">&times;</span>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: $<span id="cart-total">0</span></strong>
+            </div>
+            <button class="btn-checkout">Proceed to Checkout</button>
+            <button class="btn-clear" onclick="clearCart()">Clear Cart</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Sweet Dreams Bakery. All rights reserved. Made with 💜 for you!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
